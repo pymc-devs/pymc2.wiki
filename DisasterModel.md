@@ -1,5 +1,3 @@
-See also the version with missing data at [[DisasterModelMissing]] and the version with goodness-of-fit diagnostics at [[DisasterModelGOF]].
-
 ```python
 
 # DisasterModel.py
@@ -39,5 +37,3 @@ def r(s=s, e=e, l=l):
 
 D = Poisson('D', mu=r, value=disasters_array, observed=True)
 ```
-
-For other versions of the same model, see [[DisasterModel1]] and [[DisasterModel4]]. [[DisasterModel2]] and [[DisasterModel3]] contain alternative models that might be useful for testing model selection code.
