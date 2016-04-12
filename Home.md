@@ -12,13 +12,7 @@ PyMC is used for Bayesian modeling in a variety of fields. [Here is a partial li
 
 * [[StraightLineFit]]: A two-parameter linear regression.
 
-* [[WeibullFit]]: Fitting the parameters of a Weibull distribution.
-
-* [[NormalFit]]: Fitting the parameters of a normal distribution.
-
-* [[VonMisesFit]]: Fitting the parameters of a Von Mises distribution.
-
-* [[GelmanBioassay]]: From section 3.7 of _Bayesian Data Analysis_ by Gelman et al., 2nd ed.
+* [[VonMisesFit]]: Fitting the parameters of a Von Mises distribution
 
 * [[CustomStep]]: An example of a custom step method.
 
@@ -57,8 +51,6 @@ PyMC is used for Bayesian modeling in a variety of fields. [Here is a partial li
 * [[BayesFactor]] Simple example of Bayes factor calculation
 
 ### Gaussian process examples
-
-* [[Mean]]: Creates a mean function.
 
 * [[Covariance]]: Creates a covariance function.
 
